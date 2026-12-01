@@ -1,0 +1,27 @@
+# 가상환경 (uv / python)
+.venv/
+venv/
+grading/
+
+# 파이썬 캐시
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 민감한 데이터 및 DB, 엑셀 원본
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.xlsx
+*.xls
+*.csv
+
+# 환경 변수 및 비밀키
+.env
+.env.*
+
+# IDE / OS 설정 파일
+.vscode/
+.idea/
+.DS_Store
